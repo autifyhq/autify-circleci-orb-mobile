@@ -3,7 +3,7 @@ orbs:
   autify-mobile: autify/autify-mobile@dev:<<pipeline.git.revision>>
   autify-cli: autify/autify-cli@2
   node: circleci/node@5
-  orb-tools: circleci/orb-tools@11.1
+  orb-tools: circleci/orb-tools@11.6.1
 
 filters: &filters
   tags:

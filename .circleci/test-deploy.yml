@@ -2,7 +2,7 @@ version: 2.1
 orbs:
   autify-mobile: autify/autify-mobile@dev:<<pipeline.git.revision>>
   autify-cli: autify/autify-cli@2
-  node: circleci/node@5.3.0
+  node: circleci/node@7.2.1
   orb-tools: circleci/orb-tools@11.6.1
 
 filters: &filters
